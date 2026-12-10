@@ -17,13 +17,13 @@
 <!-- <img src="https://media.giphy.com/media/aUovxH8Vf9qDu/giphy.gif" align="right" width="255"  height="150" /> -->
   </div>
   
-  **`🤖 RPA Developer Intern | UiPath · Python · Process Automation`**
+  **`🐍 Python (Django) & 🤖 RPA Developer | UiPath · Process Automation`**
   
-  <p>Hello! I'm <strong>Arthur Saraiva de Souza</strong>, an IT intern focused on turning repetitive tasks into systems that run on their own.<br>
+  <p>Hello! I'm <strong>Arthur Saraiva de Souza</strong>, an IT intern who builds Python/Django web apps and RPA automations that turn repetitive work into systems that run on their own.<br>
   ⚙️ I build and maintain UiPath automations (REFramework, Orchestrator) and Python tools for APIs and data<br>
   🖥️ I also build internal web apps with Django and Flask, integrated with SQL Server and SAP<br>
   📚 7th semester of Computer Science at UniAnchieta<br>
-  🎯 Looking for Junior RPA Developer / Automation Analyst opportunities</p>
+  🎯 Looking for Junior Python Developer (Django) / Junior RPA Developer opportunities</p>
 </div>
 
 ## 🌐 Find Me Online
