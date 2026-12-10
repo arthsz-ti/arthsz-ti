@@ -17,11 +17,13 @@
 <!-- <img src="https://media.giphy.com/media/aUovxH8Vf9qDu/giphy.gif" align="right" width="255"  height="150" /> -->
   </div>
   
-  **`💻 IT Intern | Computer Science`**
+  **`🤖 RPA Developer Intern | UiPath · Python · Process Automation`**
   
-  <p>Hello! I'm <strong>Arthur Saraiva de Souza</strong>, 20 years old.<br>
-  🎓 Technical degree in Administration from ETEC Vasco Antônio Venchiarutti<br>
-  📚 Currently studying Computer Science at UniAnchieta</p>
+  <p>Hello! I'm <strong>Arthur Saraiva de Souza</strong>, an IT intern focused on turning repetitive tasks into systems that run on their own.<br>
+  ⚙️ I build and maintain UiPath automations (REFramework, Orchestrator) and Python tools for APIs and data<br>
+  🖥️ I also build internal web apps with Django and Flask, integrated with SQL Server and SAP<br>
+  📚 7th semester of Computer Science at UniAnchieta<br>
+  🎯 Looking for Junior RPA Developer / Automation Analyst opportunities</p>
 </div>
 
 ## 🌐 Find Me Online
@@ -31,6 +33,11 @@
     <img
         title="Linkedin - Arthur Saraiva"
         src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://arthsz-ti.github.io/">
+    <img
+        title="Portfolio - Arthur Saraiva"
+        src="https://img.shields.io/badge/Portfolio-A8540F?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
   <a href="https://github.com/arthsz-ti">
     <img
@@ -64,29 +71,46 @@
 
 ## 🛠️ Tech Stack
 
+**Automation & RPA**
+
+<p>
+  <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Orchestrator-FA4616?style=for-the-badge&logo=uipath&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REFramework-1E1E1E?style=for-the-badge&logo=uipath&logoColor=FA4616"/>
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+  <img src="https://img.shields.io/badge/KNIME-FDD800?style=for-the-badge&logo=knime&logoColor=black"/>
+</p>
+
+**Backend, Data & Web**
+
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img alt="Python" title="Python" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
+  <img alt="Django" title="Django" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"/>
+  <img alt="Flask" title="Flask" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg"/>
+  <img alt="Pandas" title="Pandas" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"/>
+  <img alt="SQL Server" title="SQL Server" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg"/>
+  <img alt="Git" title="Git" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
   <img alt="HTML5" title="HTML5" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
   <img alt="CSS3" title="CSS3" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"/>
   <img alt="JavaScript" title="JavaScript" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
   <img alt="TypeScript" title="TypeScript" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"/>
-  <img alt="Python" title="Python" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-  <img alt="C#" title="C#" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"/>
-  <img alt="Java" title="Java" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-  <img alt="SQL Server" title="SQL Server" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg"/>
-  <img alt="MongoDB" title="MongoDB" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"/>
+  <img alt="Power BI" title="Power BI" height="40" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 </div>
+
+**Corporate systems:** SAP · PowerShare · BMC &nbsp;|&nbsp; **Currently learning:** Databricks
 
 ---
 
-## 📈 GitHub Statistics
+## 🚀 Featured Projects
 
-<div align="center">
-  <div style="display: flex; justify-content: space-between; gap: 20px; margin-bottom: 20px;">
+| Project | What it does | Stack |
+|---|---|---|
+| [ConsultaCPF-Automacao](https://github.com/arthsz-ti/ConsultaCPF-Automacao) | Bot that looks up records in bulk on a website and saves the results to Excel | Python · Selenium · OpenPyXL |
+| [Bot de Cadastro de Produtos](https://github.com/arthsz-ti/Bot-de-Cadastro-de-Produtos-com-PyAutoGUI) | Bulk product registration in systems without an API | Python · PyAutoGUI |
+| [AnalizeIA](https://github.com/arthsz-ti/AnalizeIA) | Real-time object detection and counting with YOLOv8 | Python · OpenCV · YOLOv8 |
+| [NutriVision](https://github.com/arthsz-ti/oficial-Nutri-Vison) | AI nutrition analysis from a meal photo | JavaScript · AI |
+| [Credit Score Prediction](https://github.com/arthsz-ti/Python-IA-Previsoes-Estrategicas) | Random Forest and KNN to predict customer credit scores | Python · Machine Learning |
+| [Student Management API](https://github.com/arthsz-ti/Gerenciador-de-alunos) | REST API with Swagger docs | TypeScript · Node.js · Express |
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=arthsz-ti&show_icons=true&theme=midnight-purple&include_all_commits=true&locale=pt-br&border_radius=10&border_color=30363D"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arthsz-ti&theme=midnight-purple&layout=compact&custom_title=Most%20Used%20Technologies&langs_count=6&hide=php,jupyter%20notebook&locale=en&border_radius=10&border_color=30363D"/>
-  </div>
-  
-
-
-
+➡️ More on my portfolio: **[arthsz-ti.github.io](https://arthsz-ti.github.io/)**
