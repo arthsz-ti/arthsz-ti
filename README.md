@@ -106,11 +106,13 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [ConsultaCPF-Automacao](https://github.com/arthsz-ti/ConsultaCPF-Automacao) | Bot that looks up records in bulk on a website and saves the results to Excel | Python · Selenium · OpenPyXL |
-| [Bot de Cadastro de Produtos](https://github.com/arthsz-ti/Bot-de-Cadastro-de-Produtos-com-PyAutoGUI) | Bulk product registration in systems without an API | Python · PyAutoGUI |
+| [garimpo](https://github.com/arthsz-ti/garimpo) | Process mining from event logs: discovers the real flow, finds bottlenecks and ranks which steps are worth automating | Python · pandas · Jinja2 · Mermaid |
+| [repoe](https://github.com/arthsz-ti/repoe) | Inventory system that forecasts demand and tells you what to reorder, when and how much | Django · DRF · HTMX · PostgreSQL · Docker |
+| [rotas-entrega](https://github.com/arthsz-ti/rotas-entrega) | Delivery route optimizer (Clarke-Wright + 2-opt) with a map UI, integrated with repoe's API | Java 21 · Spring Boot · Leaflet |
+| [boletim](https://github.com/arthsz-ti/boletim) | Weekly sales report generated and published automatically every Monday | Python · pandas · GitHub Actions · Pages |
 | [AnalizeIA](https://github.com/arthsz-ti/AnalizeIA) | Real-time object detection and counting with YOLOv8 | Python · OpenCV · YOLOv8 |
 | [NutriVision](https://github.com/arthsz-ti/oficial-Nutri-Vison) | AI nutrition analysis from a meal photo | JavaScript · AI |
-| [Credit Score Prediction](https://github.com/arthsz-ti/Python-IA-Previsoes-Estrategicas) | Random Forest and KNN to predict customer credit scores | Python · Machine Learning |
-| [Student Management API](https://github.com/arthsz-ti/Gerenciador-de-alunos) | REST API with Swagger docs | TypeScript · Node.js · Express |
+
+📚 Coursework and practice exercises: [estudos-python](https://github.com/arthsz-ti/estudos-python) · [estudos-mobile](https://github.com/arthsz-ti/estudos-mobile)
 
 ➡️ More on my portfolio: **[arthsz-ti.github.io](https://arthsz-ti.github.io/)**
