@@ -111,7 +111,7 @@
 | [rotas-entrega](https://github.com/arthsz-ti/rotas-entrega) | Delivery route optimizer (Clarke-Wright + 2-opt) with a map UI, integrated with repoe's API | Java 21 · Spring Boot · Leaflet |
 | [boletim](https://github.com/arthsz-ti/boletim) | Weekly sales report generated and published automatically every Monday | Python · pandas · GitHub Actions · Pages |
 | [AnalizeIA](https://github.com/arthsz-ti/AnalizeIA) | Real-time object detection and counting with YOLOv8 | Python · OpenCV · YOLOv8 |
-| [NutriVision](https://github.com/arthsz-ti/oficial-Nutri-Vison) | AI nutrition analysis from a meal photo | JavaScript · AI |
+| [NutriVision](https://github.com/arthsz-ti/nutrivision) | AI nutrition analysis from a meal photo | JavaScript · AI |
 
 📚 Coursework and practice exercises: [estudos-python](https://github.com/arthsz-ti/estudos-python) · [estudos-mobile](https://github.com/arthsz-ti/estudos-mobile)
 
