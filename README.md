@@ -1,108 +1,32 @@
+<div align="center">
 
-#
-
-<picture align="center">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arthsz-ti/arthsz-ti/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arthsz-ti/arthsz-ti/output/github-contribution-grid-snake-dark.svg">
-  <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/arthsz-ti/arthsz-ti/output/github-contribution-grid-snake.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/arthsz-ti/arthsz-ti/output/github-contribution-grid-snake.svg">
 </picture>
 
-<div style="width: 100%;">
-  <div style="display: flex; justify-content: space-between; align-items: center;">
-    <h1>Arthur Saraiva 👽</h1>
-
-<img src="https://raw.githubusercontent.com/arthsz-ti/arthsz-ti/refs/heads/main/gojo-jujutsu-kaisen.gif" alt="GIF" height="150" width="300" align="right"> 
-
-<!-- <img src="https://github.com/arthsz-ti/arthsz-ti/blob/main/GIF.gif?raw=true" alt="GIF" height="150"  width="200" align="right"> 
-<!-- <img src="https://media.giphy.com/media/aUovxH8Vf9qDu/giphy.gif" align="right" width="255"  height="150" /> -->
-  </div>
-  
-  **`🐍 Python & 🤖 RPA Developer | UiPath · Process Automation`**
-  
-  <p>Hello! I'm <strong>Arthur Saraiva de Souza</strong>, an IT intern who builds Python/Django web apps and RPA automations that turn repetitive work into systems that run on their own.<br>
-  ⚙️ I build and maintain UiPath automations (REFramework, Orchestrator) and Python tools for APIs and data<br>
-  🖥️ I also build internal web apps with Django and Flask, integrated with SQL Server and SAP<br>
-  📚 7th semester of Computer Science at UniAnchieta<br>
-  🎯 Looking for Junior Python Developer / Junior RPA Developer opportunities</p>
 </div>
 
-## 🌐 Find Me Online
+# Arthur Saraiva 👽
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/arthur-saraiva-ti/">
-    <img
-        title="Linkedin - Arthur Saraiva"
-        src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://arthsz-ti.github.io/">
-    <img
-        title="Portfolio - Arthur Saraiva"
-        src="https://img.shields.io/badge/Portfolio-A8540F?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-  <a href="https://github.com/arthsz-ti">
-    <img
-        title="GitHub - Arthur Saraiva"
-        src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+<img src="https://raw.githubusercontent.com/arthsz-ti/arthsz-ti/main/gojo-jujutsu-kaisen.gif" alt="" height="150" width="260" align="right">
 
-<p align="center">
-  <a href="https://github.com/arthsz-ti?tab=repositories">
-    <img 
-        title="Meus Repositórios"
-        src="https://img.shields.io/badge/📂_Repositórios-181717?style=flat&logo=github" 
-        alt="Repositórios GitHub"/>
-  </a>
-  •
-  <a href="https://github.com/arthsz-ti?tab=followers">
-    <img 
-        title="Seguidores"
-        src="https://img.shields.io/badge/👥_%20Seguidores-181717?style=flat&logo=github" 
-        alt="Seguidores GitHub"/>
-  </a>
-  •
-  <a href="https://github.com/arthsz-ti">
-    <img 
-        title ="Views"
-        src="https://komarev.com/ghpvc/?username=arthsz-ti&label=👀%20Visualizações&color=181717&style=flat" 
-        alt="Visualizações do perfil"/>
-  </a>
-</p>
+**Python & RPA Developer**
 
-## 🛠️ Tech Stack
+I build Python/Django web apps and RPA automations that turn repetitive work into systems that run on their own.
 
-**Automation & RPA**
+- ⚙️ UiPath automations (REFramework, Orchestrator) and Python tools for APIs and data
+- 🖥️ Internal web apps with Django and Flask, integrated with SQL Server and SAP
+- 📚 7th semester of Computer Science at UniAnchieta
+- 🎯 Looking for Junior Python or Junior RPA Developer opportunities
 
 <p>
-  <img src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Orchestrator-FA4616?style=for-the-badge&logo=uipath&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REFramework-1E1E1E?style=for-the-badge&logo=uipath&logoColor=FA4616"/>
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-  <img src="https://img.shields.io/badge/KNIME-FDD800?style=for-the-badge&logo=knime&logoColor=black"/>
+  <a href="https://www.linkedin.com/in/arthur-saraiva-ti/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white"/></a>
+  <a href="https://arthsz-ti.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-A8540F?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=arthsz-ti&label=views&color=2B3FB8&style=for-the-badge"/>
 </p>
 
-**Backend, Data & Web**
-
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img alt="Python" title="Python" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-  <img alt="Django" title="Django" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"/>
-  <img alt="Flask" title="Flask" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg"/>
-  <img alt="Pandas" title="Pandas" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"/>
-  <img alt="SQL Server" title="SQL Server" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg"/>
-  <img alt="Git" title="Git" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
-  <img alt="HTML5" title="HTML5" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
-  <img alt="CSS3" title="CSS3" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"/>
-  <img alt="JavaScript" title="JavaScript" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
-  <img alt="TypeScript" title="TypeScript" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"/>
-  <img alt="Power BI" title="Power BI" height="40" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-</div>
-
-**Corporate systems:** SAP · PowerShare · BMC &nbsp;|&nbsp; **Currently learning:** Databricks
-
----
-
-## 🚀 Featured Projects
+## 🚀 Featured projects
 
 ### Start here: [garimpo](https://github.com/arthsz-ti/garimpo)
 
@@ -112,17 +36,74 @@ Before automating anything, someone has to answer: *which step is actually worth
 
 **Python · pandas · Jinja2 · Mermaid · pytest.** The sample data is fictional, and the README also says [what is still weak](https://github.com/arthsz-ti/garimpo#o-que-ainda-está-fraco).
 
-### More projects
+### See them running
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arthsz-ti/repoe"><img src="https://raw.githubusercontent.com/arthsz-ti/repoe/main/docs/painel.png" alt="repoe dashboard"></a><br>
+      <b><a href="https://github.com/arthsz-ti/repoe">repoe</a></b><br>
+      Inventory that forecasts demand and tells you what to reorder, when and how much.<br>
+      <sub>Django · DRF · HTMX · PostgreSQL · Docker</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arthsz-ti/rotas-entrega"><img src="https://raw.githubusercontent.com/arthsz-ti/rotas-entrega/main/docs/mapa-exemplo.png" alt="Delivery routes on a map"></a><br>
+      <b><a href="https://github.com/arthsz-ti/rotas-entrega">rotas-entrega</a></b><br>
+      Delivery route optimizer with a map, integrated with repoe's API.<br>
+      <sub>Java 21 · Spring Boot · Leaflet</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arthsz-ti/falta-um"><img src="https://raw.githubusercontent.com/arthsz-ti/falta-um/main/docs/esteira.png" alt="Simulated production line checking boxes"></a><br>
+      <b><a href="https://github.com/arthsz-ti/falta-um">falta-um</a></b><br>
+      Counts the items in a box from a photo and shows which spot is empty.<br>
+      <sub>Python · Django · computer vision · Three.js</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://arthsz-ti.github.io/voce-contra-o-robo/"><img src="https://raw.githubusercontent.com/arthsz-ti/voce-contra-o-robo/main/docs/jogo.png" alt="You versus the robot"></a><br>
+      <b><a href="https://github.com/arthsz-ti/voce-contra-o-robo">voce-contra-o-robo</a></b> (<a href="https://arthsz-ti.github.io/voce-contra-o-robo/">play it</a>)<br>
+      Race a robot at filling in forms, 45 seconds, same screen.<br>
+      <sub>JavaScript · Python · Playwright</sub>
+    </td>
+  </tr>
+</table>
+
+### More
 
 | Project | What it does | Stack |
 |---|---|---|
-| [repoe](https://github.com/arthsz-ti/repoe) | Inventory system that forecasts demand and tells you what to reorder, when and how much | Django · DRF · HTMX · PostgreSQL · Docker |
-| [rotas-entrega](https://github.com/arthsz-ti/rotas-entrega) | Delivery route optimizer (Clarke-Wright + 2-opt) with a map UI, integrated with repoe's API | Java 21 · Spring Boot · Leaflet |
-| [boletim](https://github.com/arthsz-ti/boletim) | Weekly sales report generated and published automatically every Monday ([see it live](https://arthsz-ti.github.io/boletim/)) | Python · pandas · GitHub Actions · Pages |
-| [voce-contra-o-robo](https://github.com/arthsz-ti/voce-contra-o-robo) | Browser game where you race a robot at filling in forms ([play it](https://arthsz-ti.github.io/voce-contra-o-robo/)) | JavaScript · Python · Playwright |
-| [AnalizeIA](https://github.com/arthsz-ti/AnalizeIA) | Real-time object detection and counting with YOLOv8 | Python · OpenCV · YOLOv8 |
-| [NutriVision](https://github.com/arthsz-ti/nutrivision) | AI nutrition analysis from a meal photo | JavaScript · AI |
+| [boletim](https://github.com/arthsz-ti/boletim) | Weekly sales report that writes and publishes itself every Monday ([see it live](https://arthsz-ti.github.io/boletim/)) | Python · pandas · GitHub Actions |
+| [detector-epi](https://github.com/arthsz-ti/detector-epi) | Webcam check of safety equipment, by job role | Python · YOLO · OpenCV |
+| [AnalizeIA](https://github.com/arthsz-ti/AnalizeIA) | Real-time object detection and counting | Python · OpenCV · YOLOv8 |
+| [NutriVision](https://github.com/arthsz-ti/nutrivision) | Nutrition analysis from a meal photo (team project) | React · Flask · Gemini |
 
-📚 Coursework and practice exercises: [estudos-python](https://github.com/arthsz-ti/estudos-python) · [estudos-mobile](https://github.com/arthsz-ti/estudos-mobile)
+Coursework and practice: [estudos-python](https://github.com/arthsz-ti/estudos-python) · [estudos-mobile](https://github.com/arthsz-ti/estudos-mobile)
 
-➡️ More on my portfolio: **[arthsz-ti.github.io](https://arthsz-ti.github.io/)**
+## 🛠️ Tech stack
+
+<p>
+  <img alt="UiPath" src="https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white"/>
+  <img alt="Selenium" src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
+  <img alt="n8n" src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+  <img alt="KNIME" src="https://img.shields.io/badge/KNIME-FDD800?style=for-the-badge&logo=knime&logoColor=black"/>
+</p>
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img alt="Django" src="https://img.shields.io/badge/Django-0C4B33?style=for-the-badge&logo=django&logoColor=white"/>
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-3B3F46?style=for-the-badge&logo=flask&logoColor=white"/>
+  <img alt="Java" src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+</p>
+<p>
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img alt="SQL Server" src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge"/>
+  <img alt="Power BI" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black"/>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
+
+**Corporate systems:** SAP · PowerShare · BMC &nbsp;|&nbsp; **Currently learning:** Databricks
